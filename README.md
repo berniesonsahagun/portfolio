@@ -1,50 +1,32 @@
-# React + TypeScript + Vite
+# Bernieson Sahagun — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio, built to look and feel like a Windows 95 desktop.
+Open the windows to read about my work history, projects, and skills.
 
-Currently, two official plugins are available:
+**Live site:** https://berniesonsahagun.xyz
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Built with
 
-## Expanding the ESLint configuration
+- [React](https://react.dev/) 18 + [TypeScript](https://www.typescriptlang.org/)
+- [Vite](https://vite.dev/)
+- [React95](https://github.com/React95/React95) — Windows 95 components and icons
+- [styled-components](https://styled-components.com/) and Sass
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Running locally
 
-- Configure the top-level `parserOptions` property like this:
-
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```bash
+npm install
+npm run dev       # start the dev server
+npm run build     # typecheck and build to dist/
+npm run lint
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+## Contact
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
+- Email: berniesonsahagun@gmail.com
+- LinkedIn: https://www.linkedin.com/in/bernieson-sahagun/
+- GitHub: https://github.com/berniesonsahagun
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+## Credits
+
+Thanks to the contributors of [React95](https://github.com/React95/React95).
