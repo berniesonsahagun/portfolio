@@ -1,5 +1,5 @@
 /**
- * Turns a storage key from src/content/*.json (e.g. "about/bernie-me.jpg")
+ * Turns a storage key from src/content/*.json (e.g. "about/bernie-me.webp")
  * into a URL.
  *
  * Keys resolve against VITE_ASSET_BASE_URL, so moving images to another host

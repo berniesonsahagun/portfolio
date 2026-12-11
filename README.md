@@ -18,12 +18,18 @@ npm install
 npm run dev       # start the dev server
 npm run build     # typecheck and build to dist/
 npm run lint
+npm run assets:upload   # push public/assets/ to R2 (needs .env.local)
 ```
 
 ## Content
 
 All copy and links live in JSON under [`src/content/`](src/content/README.md),
 checked against zod schemas when Vite runs.
+
+## Images
+
+Images and files are served from a shared Cloudflare R2 bucket under
+`portfolio/`. Setup, uploading and env vars: [docs/image-storage.md](docs/image-storage.md).
 
 ## Contact
 

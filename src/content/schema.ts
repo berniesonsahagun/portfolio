@@ -11,7 +11,7 @@
  */
 import { z } from "zod";
 
-/** A storage key such as "about/bernie-me.jpg": no scheme, no leading slash. */
+/** A storage key such as "about/bernie-me.webp": no scheme, no leading slash. */
 const assetKey = z
   .string()
   .regex(/^(?!\/)(?![a-z]+:)[\w\-./]+$/i, "must be a relative asset key, not a URL or absolute path");
