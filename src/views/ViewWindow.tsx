@@ -8,6 +8,7 @@ import {
 import { about, contact, menu, projects, site, type ViewId } from "@/content";
 
 import { AboutView } from "./About/AboutView";
+import { ProjectsView } from "./Projects/ProjectsView";
 import styles from "./ViewWindow.module.css";
 
 export interface ViewProps {
@@ -40,7 +41,7 @@ const VIEWS: Record<ViewId, ViewConfig> = {
     tone: "accent",
     size: "wide",
     footer: `${projects.window.footer}  //  ${pad(projects.items.length)} PROJECTS`,
-    render: () => <Placeholder label="Projects" />,
+    render: () => <ProjectsView />,
   },
   contact: {
     tone: "magenta",
