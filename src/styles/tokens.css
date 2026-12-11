@@ -48,6 +48,7 @@
   --glow-teal: 0 0 40px rgb(98 228 221 / 0.28); /* main menu window */
   --glow-teal-bar: 0 0 8px rgb(98 228 221 / 0.8);
   --glow-magenta-bar: 0 0 8px rgb(255 112 157 / 0.8);
+  --glow-magenta: 0 0 40px rgb(255 112 157 / 0.25); /* contact window halo */
   --glow-text-accent: 0 0 24px rgb(232 255 73 / 0.35); /* display title */
   --shadow-window: 0 24px 48px rgb(0 0 0 / 0.6);
   --blur-glass: 6px;
@@ -112,6 +113,10 @@
   /* ---- Layout ---- */
   --frame-inset: 32px; /* edge frame distance from viewport */
   --window-width: 542px;
+  --window-width-wide: 810px; /* projects window */
+  --window-bar-height: 48px; /* floating window title bar */
+  --control-size: 32px; /* close button */
+  --indicator-width: 88px; /* acid bar on a window's top edge */
   --menu-width: 600px;
 
   /* ---- Motion ---- */
