@@ -1,0 +1,210 @@
+/* Floating window over a dimmed scene. Values come from src/styles/tokens.css. */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--frame-inset);
+  background: var(--color-overlay);
+  backdrop-filter: blur(var(--blur-glass));
+  animation: overlay-in var(--duration-base) var(--ease-out) both;
+}
+
+.overlay[data-state="closing"] {
+  animation-name: overlay-out;
+}
+
+.window {
+  --tone: var(--color-accent);
+  --tone-glow: var(--glow-accent);
+  --tone-bar-glow: var(--glow-accent-bar);
+
+  position: relative;
+  z-index: var(--z-window);
+  display: flex;
+  flex-direction: column;
+  width: min(var(--window-width), 100%);
+  max-height: 100%;
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-none);
+  background: var(--color-window);
+  box-shadow: var(--shadow-window), var(--tone-glow);
+  outline: none;
+  animation: window-in var(--duration-base) var(--ease-out) both;
+}
+
+.overlay[data-state="closing"] .window {
+  animation-name: window-out;
+}
+
+.window[data-tone="magenta"] {
+  --tone: var(--color-magenta);
+  --tone-glow: var(--glow-magenta);
+  --tone-bar-glow: var(--glow-magenta-bar);
+
+  border-color: var(--color-magenta);
+}
+
+.window[data-size="wide"] {
+  width: min(var(--window-width-wide), 100%);
+}
+
+/* Acid (or magenta) bar on the top-left edge. */
+.window::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--border-width) * -1 - var(--indicator-height));
+  left: calc(var(--border-width) * -1);
+  width: var(--indicator-width);
+  height: var(--indicator-height);
+  background: var(--tone);
+  box-shadow: var(--tone-bar-glow);
+}
+
+/* ---- Title bar ---- */
+
+.titleBar {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-16);
+  height: var(--window-bar-height);
+  padding: 0 var(--space-8) 0 var(--space-16);
+  border-bottom: var(--border-width) solid var(--color-divider);
+  background: var(--color-window-bar);
+}
+
+.prompt {
+  color: var(--color-teal);
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+}
+
+.title {
+  display: flex;
+  flex: 1;
+  gap: var(--space-20);
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+}
+
+.slash {
+  color: var(--color-text-dim);
+}
+
+.close {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--control-size);
+  height: var(--control-size);
+  border: var(--border-width) solid var(--color-border-control);
+  background: var(--color-control);
+  color: var(--color-text);
+  cursor: pointer;
+  transition:
+    border-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+}
+
+.close:hover {
+  border-color: var(--tone);
+  color: var(--tone);
+}
+
+.close:focus-visible {
+  outline: var(--border-width) solid var(--tone);
+  outline-offset: var(--space-2);
+}
+
+/* ---- Content ---- */
+
+.body {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: var(--space-32);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--color-border) transparent;
+  scrollbar-width: thin;
+}
+
+/* ---- Footer ---- */
+
+.footer {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-12) var(--space-16);
+  border-top: var(--border-width) solid var(--color-divider-subtle);
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-xs);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+  white-space: pre;
+}
+
+.stripes {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.stripes > span {
+  width: var(--space-4);
+  height: var(--space-10);
+  background: var(--tone);
+  transform: skewX(-30deg);
+}
+
+/* ---- Motion ---- */
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes overlay-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes window-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--space-12)) scale(0.98);
+  }
+}
+
+@keyframes window-out {
+  to {
+    opacity: 0;
+    transform: translateY(var(--space-8)) scale(0.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay,
+  .window {
+    animation-duration: var(--duration-fast);
+  }
+
+  /* Fade only: no movement. */
+  .window {
+    animation-name: overlay-in;
+  }
+
+  .overlay[data-state="closing"] .window {
+    animation-name: overlay-out;
+  }
+}
