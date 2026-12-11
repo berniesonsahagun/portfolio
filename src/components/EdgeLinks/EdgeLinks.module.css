@@ -1,0 +1,159 @@
+/* Edge social links. Values come only from src/styles/tokens.css. */
+
+.edges {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-chrome);
+  pointer-events: none;
+}
+
+/* ---- One group per edge, centred on the frame line ---- */
+
+.group {
+  position: absolute;
+  display: flex;
+  gap: var(--space-40);
+  pointer-events: auto;
+}
+
+.top,
+.bottom {
+  left: 50%;
+  flex-direction: row;
+}
+
+.top {
+  top: var(--frame-inset);
+  transform: translate(-50%, -50%);
+}
+
+.bottom {
+  bottom: var(--frame-inset);
+  transform: translate(-50%, 50%);
+}
+
+.left,
+.right {
+  top: 50%;
+  flex-direction: column;
+}
+
+.left {
+  left: var(--frame-inset);
+  transform: translate(-50%, -50%);
+}
+
+.right {
+  right: var(--frame-inset);
+  transform: translate(50%, -50%);
+}
+
+/* ---- Chip ---- */
+
+.link {
+  --chip-color: var(--color-accent);
+  --chip-glow: var(--glow-accent-strong);
+  --chip-dot-glow: var(--glow-accent-bar);
+
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  padding-block: var(--space-12);
+  padding-inline: var(--space-14);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-none);
+  background: var(--color-surface-glass);
+  backdrop-filter: blur(var(--blur-glass));
+  font-family: var(--font-mono);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-none);
+  white-space: nowrap;
+  transition:
+    border-color var(--duration-base) var(--ease-out),
+    box-shadow var(--duration-base) var(--ease-out),
+    color var(--duration-base) var(--ease-out);
+}
+
+.magenta {
+  --chip-color: var(--color-magenta);
+  --chip-glow: var(--glow-magenta-bar);
+  --chip-dot-glow: var(--glow-magenta-bar);
+}
+
+.teal {
+  --chip-color: var(--color-teal);
+  --chip-glow: var(--glow-teal-bar);
+  --chip-dot-glow: var(--glow-teal-bar);
+}
+
+/* Right edge reads top to bottom; left edge is the same turned over, bottom to top. */
+.left .link,
+.right .link {
+  writing-mode: vertical-rl;
+}
+
+.left .link {
+  transform: rotate(180deg);
+}
+
+.dot {
+  flex: none;
+  width: var(--space-8);
+  height: var(--space-8);
+  border-radius: var(--radius-full);
+  background: var(--chip-color);
+  box-shadow: var(--chip-dot-glow);
+}
+
+.label {
+  color: var(--color-text);
+  font-size: var(--text-label);
+  letter-spacing: var(--tracking-label);
+}
+
+.handle {
+  color: var(--color-text-dim);
+  font-size: var(--text-label-sm);
+  font-weight: var(--weight-regular);
+}
+
+.arrow {
+  color: var(--color-accent);
+  font-family: var(--font-body); /* the mono arrow glyph is too small */
+  font-size: var(--text-label-lg);
+  transition: transform var(--duration-base) var(--ease-out);
+}
+
+/* ---- Neon hover and focus ---- */
+
+.link:hover,
+.link:focus-visible {
+  border-color: var(--chip-color);
+  box-shadow: var(--chip-glow);
+}
+
+.link:hover .label,
+.link:focus-visible .label {
+  color: var(--chip-color);
+}
+
+.link:hover .arrow,
+.link:focus-visible .arrow {
+  transform: translate(var(--space-2), calc(-1 * var(--space-2)));
+}
+
+.link:focus-visible {
+  outline-color: var(--chip-color);
+  outline-offset: var(--space-4);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
