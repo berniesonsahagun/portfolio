@@ -1,19 +1,16 @@
+import { MainMenu } from "@/components/MainMenu/MainMenu";
 import { Stage } from "@/components/Stage/Stage";
-import { site } from "@/content";
-import styles from "./App.module.css";
+import type { ViewId } from "@/content";
 
-/* Token check: everything below is styled only with tokens from src/styles/tokens.css. */
+/** Placeholder until the floating window (#9) and ?view= URL (#10) land. */
+function openView(view: ViewId) {
+  console.info(`[menu] open ${view}`);
+}
+
 function App() {
-  const { kicker, headline, tagline } = site.menuWindow;
   return (
     <Stage>
-      <div className={styles.lockup}>
-        <p className={styles.kicker}>{kicker}</p>
-        <h1 className={styles.title}>
-          {headline.lead} <span className={styles.accent}>{headline.accent}</span>
-        </h1>
-        <p className={styles.tagline}>{tagline}</p>
-      </div>
+      <MainMenu onSelect={openView} />
     </Stage>
   );
 }

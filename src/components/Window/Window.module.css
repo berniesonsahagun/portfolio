@@ -1,0 +1,89 @@
+.window {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(var(--menu-width), 100%);
+  background: var(--color-window-glass);
+  border: var(--border-width) solid var(--color-teal);
+  box-shadow: var(--glow-teal), var(--shadow-window);
+  backdrop-filter: blur(var(--blur-glass));
+}
+
+/* Acid indicator sitting on the top-left edge. */
+.topBar {
+  position: absolute;
+  top: calc(-1 * var(--border-width) - var(--indicator-height));
+  left: calc(-1 * var(--border-width));
+  width: calc(var(--space-32) * 3);
+  height: var(--indicator-height);
+  background: var(--color-accent);
+  box-shadow: var(--glow-accent-bar);
+}
+
+.titleBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-14) var(--space-20);
+  background: var(--color-surface-raised);
+  border-bottom: var(--border-width) solid var(--color-divider);
+}
+
+.title {
+  display: flex;
+  gap: var(--space-16);
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+}
+
+.prompt {
+  color: var(--color-text-dim);
+}
+
+.dots {
+  display: flex;
+  gap: var(--space-8);
+}
+
+.dotMagenta,
+.dotTeal,
+.dotAccent {
+  width: var(--space-8);
+  height: var(--space-8);
+  border-radius: var(--radius-full);
+}
+
+.dotMagenta {
+  background: var(--color-magenta);
+  box-shadow: var(--glow-magenta-bar);
+}
+
+.dotTeal {
+  background: var(--color-teal);
+  box-shadow: var(--glow-teal-bar);
+}
+
+.dotAccent {
+  background: var(--color-accent);
+  box-shadow: var(--glow-accent-bar);
+}
+
+.body {
+  padding: var(--space-40);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-14) var(--space-20);
+  border-top: var(--border-width) solid var(--color-divider-subtle);
+  color: var(--color-text-dim);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-xs);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label-wide);
+}
