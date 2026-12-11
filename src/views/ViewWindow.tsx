@@ -7,6 +7,7 @@ import {
 } from "@/components/FloatingWindow/FloatingWindow";
 import { about, contact, menu, projects, site, type ViewId } from "@/content";
 
+import { AboutView } from "./About/AboutView";
 import styles from "./ViewWindow.module.css";
 
 export interface ViewProps {
@@ -33,7 +34,7 @@ const VIEWS: Record<ViewId, ViewConfig> = {
     tone: "accent",
     size: "default",
     footer: about.window.footer,
-    render: () => <Placeholder label="About" />,
+    render: (props) => <AboutView {...props} />,
   },
   projects: {
     tone: "accent",
