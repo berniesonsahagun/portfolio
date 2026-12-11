@@ -1,10 +1,14 @@
 import { Stage } from "@/components/Stage/Stage";
 import { site } from "@/content";
+import { useViewParam } from "@/hooks/useViewParam";
+import { ViewWindow } from "@/views/ViewWindow";
 import styles from "./App.module.css";
 
 /* Token check: everything below is styled only with tokens from src/styles/tokens.css. */
 function App() {
   const { kicker, headline, tagline } = site.menuWindow;
+  // openView is what the main menu's onSelect calls.
+  const { view, openView, closeView } = useViewParam();
   return (
     <Stage>
       <div className={styles.lockup}>
@@ -14,6 +18,7 @@ function App() {
         </h1>
         <p className={styles.tagline}>{tagline}</p>
       </div>
+      <ViewWindow view={view} onClose={closeView} onNavigate={openView} />
     </Stage>
   );
 }
