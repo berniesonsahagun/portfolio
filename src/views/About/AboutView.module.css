@@ -1,0 +1,309 @@
+/* About window. Values come from src/styles/tokens.css. */
+
+.about {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-40);
+}
+
+/* ---- Hero (Figma frame "About open") ---- */
+
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+}
+
+.circuit {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: calc(var(--space-60) + var(--space-32));
+  fill: none;
+  stroke: var(--color-border);
+  stroke-width: var(--border-width);
+  pointer-events: none;
+}
+
+.nodeTeal {
+  fill: var(--color-teal);
+  stroke: none;
+}
+
+.nodeMagenta {
+  fill: var(--color-magenta);
+  stroke: none;
+}
+
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  color: var(--color-magenta);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label-wide);
+}
+
+.kickerBox {
+  display: grid;
+  place-items: center;
+  width: var(--space-12);
+  height: var(--space-12);
+  border: var(--border-width) solid currentColor;
+  font-size: var(--text-label-xs);
+  line-height: var(--leading-none);
+}
+
+.headline {
+  position: relative;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-title);
+  letter-spacing: var(--tracking-title);
+}
+
+.accent {
+  color: var(--color-accent);
+  text-shadow: var(--glow-text-accent);
+}
+
+.intro,
+.text {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-body);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-20);
+  margin-top: var(--space-12);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-40);
+  padding: var(--space-16);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-family: var(--font-display);
+  font-size: var(--text-button);
+  font-weight: var(--weight-bold);
+  cursor: pointer;
+  transition: box-shadow var(--duration-fast) var(--ease-out);
+}
+
+.cta:hover {
+  box-shadow: var(--glow-accent-strong);
+}
+
+.cta:focus-visible,
+.resume:focus-visible {
+  outline: var(--border-width) solid var(--color-accent);
+  outline-offset: var(--space-4);
+}
+
+.ctaNote {
+  color: var(--color-text-dim);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-xs);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+}
+
+/* ---- Sections ---- */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding-top: var(--space-24);
+  border-top: var(--border-width) solid var(--color-divider-subtle);
+}
+
+.sectionLabel {
+  color: var(--color-teal);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label-wide);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-20);
+}
+
+.photo {
+  flex: none;
+  width: calc(var(--space-60) + var(--space-40));
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: var(--border-width) solid var(--color-border-strong);
+  background: var(--color-surface);
+}
+
+.profileText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.name {
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--text-brand);
+  font-weight: var(--weight-bold);
+}
+
+.meta {
+  color: var(--color-text-dim);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+}
+
+.resume {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  width: fit-content;
+  margin-top: var(--space-8);
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.resume:hover {
+  text-shadow: var(--glow-text-accent);
+}
+
+/* ---- Experience ---- */
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.job {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding-left: var(--space-16);
+  border-left: var(--indicator-height) solid var(--color-border);
+}
+
+.job:first-child {
+  border-left-color: var(--color-accent);
+}
+
+.dates {
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+}
+
+.jobTitle {
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--text-body-lg);
+  font-weight: var(--weight-bold);
+}
+
+.company {
+  color: var(--color-text-muted);
+  font-weight: var(--weight-regular);
+}
+
+.job .text {
+  margin-top: var(--space-4);
+}
+
+/* ---- Skills ---- */
+
+.skillGroups {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-20);
+}
+
+.groupName {
+  margin-bottom: var(--space-8);
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--text-button);
+  font-weight: var(--weight-bold);
+}
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.skill {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) var(--space-20);
+  gap: var(--space-12);
+  align-items: center;
+}
+
+.skillName {
+  color: var(--color-text-muted);
+  font-size: var(--text-button);
+}
+
+.meter {
+  height: var(--space-4);
+  background: var(--color-surface-raised);
+  box-shadow: inset 0 0 0 var(--border-width) var(--color-divider-subtle);
+}
+
+.meterFill {
+  display: block;
+  height: 100%;
+  background: var(--color-accent);
+  box-shadow: var(--glow-accent-bar);
+}
+
+.level {
+  color: var(--color-text-dim);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-xs);
+  text-align: right;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+
+.chip {
+  padding: var(--space-4) var(--space-10);
+  border: var(--border-width) solid var(--color-border);
+  background: var(--color-surface-glass);
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+}
