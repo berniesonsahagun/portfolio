@@ -1,0 +1,114 @@
+/* Corner readouts inside the edge frame. Figma: 6:46, 6:53, 6:56, 6:57. */
+
+.hud {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-chrome);
+  pointer-events: none;
+}
+
+.corner {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-family: var(--font-mono);
+  font-weight: var(--weight-medium);
+  white-space: nowrap;
+}
+
+/* Inside the 32px frame, 28px in from its edge (x60). */
+.topLeft {
+  top: calc(var(--frame-inset) + var(--space-20));
+  left: calc(var(--frame-inset) + var(--space-24) + var(--space-4));
+}
+
+.topRight {
+  top: calc(var(--frame-inset) + var(--space-32) + var(--space-2));
+  right: calc(var(--frame-inset) + var(--space-24) + var(--space-4));
+}
+
+.bottomLeft {
+  bottom: calc(var(--frame-inset) + var(--space-24) + var(--space-4));
+  left: calc(var(--frame-inset) + var(--space-24) + var(--space-4));
+}
+
+.bottomRight {
+  right: calc(var(--frame-inset) + var(--space-24) + var(--space-4));
+  bottom: calc(var(--frame-inset) + var(--space-32));
+}
+
+/* ---- Brand lockup ---- */
+.brand {
+  gap: var(--space-12);
+  min-height: calc(var(--space-60) - var(--space-4));
+}
+
+.bolt {
+  display: grid;
+  place-items: center;
+  width: calc(var(--space-32) + var(--space-4));
+  height: calc(var(--space-32) + var(--space-4));
+  background: var(--color-accent);
+  clip-path: polygon(0 0, 100% 0, 100% 78%, 78% 100%, 0 100%);
+  box-shadow: var(--glow-accent-strong);
+}
+
+.bolt svg {
+  width: var(--space-24);
+  height: var(--space-24);
+  fill: var(--color-on-accent);
+}
+
+.lockup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.brandTitle {
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--text-brand);
+  font-weight: var(--weight-bold);
+  letter-spacing: calc(var(--tracking-display) * 0.8);
+}
+
+.brandSubtitle {
+  color: var(--color-text-dim);
+  font-size: var(--text-label-xs);
+  letter-spacing: var(--tracking-label);
+}
+
+/* ---- Status lines ---- */
+.status {
+  color: var(--color-text-dim);
+  font-size: var(--text-label-sm);
+  letter-spacing: var(--tracking-label-wide);
+}
+
+.online {
+  color: var(--color-teal);
+}
+
+.version {
+  color: var(--color-text-dim);
+  font-size: var(--text-label-sm);
+  letter-spacing: var(--tracking-label-wide);
+}
+
+.dot {
+  width: var(--space-8);
+  height: var(--space-8);
+  border-radius: var(--radius-full);
+}
+
+.dotAccent {
+  background: var(--color-accent);
+  box-shadow: var(--glow-accent-bar);
+}
+
+.dotTeal {
+  background: var(--color-teal);
+  box-shadow: var(--glow-teal-bar);
+}

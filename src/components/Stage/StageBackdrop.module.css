@@ -1,0 +1,295 @@
+/*
+ * Night City stage backdrop. Measurements come from the 1440x900 Figma frame
+ * "Main Menu · Home" (6:2) and are turned into percentages so the scene scales
+ * with the viewport. Colours are tokens only; translucent variants use color-mix.
+ */
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-backdrop);
+  pointer-events: none;
+}
+
+.backdrop > * {
+  position: absolute;
+}
+
+/* ---- Atmosphere: teal light from the left, magenta from beyond the right edge (6:4, 6:5) ---- */
+.atmosphere {
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70.4% 62.5% at 0% 48.75%, var(--color-atmos-teal), transparent),
+    radial-gradient(ellipse 90.9% 65.8% at 132.7% 31.6%, var(--color-atmos-magenta), transparent);
+}
+
+/* Desktop dot matrix (6:6) */
+.dots {
+  inset: 0;
+  background-image: radial-gradient(
+    circle at center,
+    color-mix(in srgb, var(--color-border) 35%, transparent) 1px,
+    transparent 1.5px
+  );
+  background-size: var(--space-40) var(--space-40);
+  background-position: center;
+}
+
+/* ---- Night City map (6:16): x144 y330, 1152x520, shown at 30% ---- */
+.city {
+  top: 36.667%;
+  right: 10%;
+  bottom: 5.556%;
+  left: 10%;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-grid);
+  opacity: 0.3;
+}
+
+.city > * {
+  position: absolute;
+}
+
+/* Artwork sits on the right 650/1152 of the map, full height. */
+.skyline {
+  top: 0;
+  right: 0;
+  width: 56.424%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: right bottom;
+}
+
+/* City image fade (6:19) and lower map vignette (6:20) */
+.cityFade {
+  inset: 0;
+  background:
+    linear-gradient(
+      to bottom,
+      transparent 55%,
+      color-mix(in srgb, var(--color-bg) 72%, transparent)
+    ),
+    linear-gradient(
+      to right,
+      var(--color-surface) 38.9%,
+      color-mix(in srgb, var(--color-surface) 32%, transparent) 50.6%,
+      transparent 63.4%
+    );
+}
+
+/* Map grid (6:21) */
+.cityGrid {
+  inset: 0;
+  background-image:
+    linear-gradient(to right, var(--color-grid) var(--border-width), transparent var(--border-width)),
+    linear-gradient(to bottom, var(--color-grid) var(--border-width), transparent var(--border-width));
+  background-size: var(--space-40) var(--space-40);
+  opacity: 0.35;
+}
+
+/* Map corner brackets (6:24) */
+.mapBracket {
+  width: var(--space-24);
+  height: var(--space-24);
+  border: 0 solid var(--color-teal);
+}
+
+.mapBracket.topLeft {
+  top: var(--space-8);
+  left: var(--space-8);
+  border-top-width: var(--indicator-height);
+  border-left-width: var(--indicator-height);
+}
+
+.mapBracket.bottomRight {
+  right: var(--space-8);
+  bottom: var(--space-8);
+  border-right-width: var(--indicator-height);
+  border-bottom-width: var(--indicator-height);
+}
+
+/* Backdrop fade over the whole scene (6:36) */
+.fade {
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--color-bg) 90%, transparent),
+    color-mix(in srgb, var(--color-bg) 20%, transparent) 45%,
+    color-mix(in srgb, var(--color-bg) 85%, transparent)
+  );
+}
+
+/* ---- Ambience: faint CRT scanlines with a slow flicker ---- */
+.scanlines {
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--color-void) 28%, transparent) 0 var(--border-width),
+    transparent var(--border-width) var(--space-4)
+  );
+  animation: flicker 7s steps(1, end) infinite;
+}
+
+@keyframes flicker {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  91% {
+    opacity: 0.35;
+  }
+  93% {
+    opacity: 0.7;
+  }
+  95% {
+    opacity: 0.45;
+  }
+}
+
+/* ---- Edge frame (6:37) and acid corner brackets (6:38-6:44) ---- */
+.frame {
+  inset: var(--frame-inset);
+  border: var(--border-width) solid color-mix(in srgb, var(--color-border) 70%, transparent);
+}
+
+.bracket {
+  width: calc(var(--space-24) + var(--space-4));
+  height: calc(var(--space-24) + var(--space-4));
+  border: 0 solid var(--color-accent);
+  filter: drop-shadow(0 0 var(--space-4) color-mix(in srgb, var(--color-accent) 60%, transparent));
+}
+
+.bracket.topLeft {
+  top: calc(var(--frame-inset) - var(--border-width));
+  left: calc(var(--frame-inset) - var(--border-width));
+  border-top-width: var(--indicator-height);
+  border-left-width: var(--indicator-height);
+}
+
+.bracket.topRight {
+  top: calc(var(--frame-inset) - var(--border-width));
+  right: calc(var(--frame-inset) - var(--border-width));
+  border-top-width: var(--indicator-height);
+  border-right-width: var(--indicator-height);
+}
+
+.bracket.bottomLeft {
+  bottom: calc(var(--frame-inset) - var(--border-width));
+  left: calc(var(--frame-inset) - var(--border-width));
+  border-bottom-width: var(--indicator-height);
+  border-left-width: var(--indicator-height);
+}
+
+.bracket.bottomRight {
+  right: calc(var(--frame-inset) - var(--border-width));
+  bottom: calc(var(--frame-inset) - var(--border-width));
+  border-right-width: var(--indicator-height);
+  border-bottom-width: var(--indicator-height);
+}
+
+/* Registration crosses (6:8-6:14): 11px plus signs at x43/x1385, y122/y818 */
+.cross {
+  width: var(--space-12);
+  height: var(--space-12);
+  background:
+    linear-gradient(var(--color-border), var(--color-border)) center / var(--border-width) 100% no-repeat,
+    linear-gradient(var(--color-border), var(--color-border)) center / 100% var(--border-width) no-repeat;
+}
+
+.cross.topLeft {
+  top: 13.556%;
+  left: calc(var(--frame-inset) + var(--space-10));
+}
+
+.cross.topRight {
+  top: 13.556%;
+  right: calc(var(--frame-inset) + var(--space-10));
+}
+
+.cross.bottomLeft {
+  bottom: 7.889%;
+  left: calc(var(--frame-inset) + var(--space-10));
+}
+
+.cross.bottomRight {
+  right: calc(var(--frame-inset) + var(--space-10));
+  bottom: 7.889%;
+}
+
+/* ---- Glitch bars beside the menu window (6:124-6:127), offset from the stage centre ---- */
+.glitch {
+  height: var(--indicator-height);
+  animation: glitch 5s steps(1, end) infinite;
+}
+
+.glitchAccent {
+  background: var(--color-accent);
+  box-shadow: var(--glow-accent-bar);
+}
+
+.glitchTeal {
+  background: var(--color-teal);
+  box-shadow: var(--glow-teal-bar);
+}
+
+.glitchMagenta {
+  background: var(--color-magenta);
+  box-shadow: var(--glow-magenta-bar);
+}
+
+/* 1440x900 frame centre is (720, 450). */
+.glitchRightTop {
+  top: calc(50% - 95px);
+  left: calc(50% + 316px);
+  width: calc(var(--space-60) + var(--space-4));
+}
+
+.glitchRightBottom {
+  top: calc(50% - 87px);
+  left: calc(50% + 316px);
+  width: calc(var(--space-24) + var(--space-4));
+  animation-delay: -1.3s;
+}
+
+.glitchLeftTop {
+  top: calc(50% + 155px);
+  left: calc(50% - 380px);
+  width: calc(var(--space-60) + var(--space-4));
+  animation-delay: -2.6s;
+}
+
+.glitchLeftBottom {
+  top: calc(50% + 163px);
+  left: calc(50% - 348px);
+  width: var(--space-32);
+  animation-delay: -3.9s;
+}
+
+@keyframes glitch {
+  0%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+  92% {
+    opacity: 0.4;
+    transform: translateX(var(--space-4));
+  }
+  94% {
+    opacity: 1;
+    transform: translateX(calc(var(--space-2) * -1));
+  }
+  96% {
+    opacity: 0.7;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scanlines,
+  .glitch {
+    animation: none;
+  }
+}

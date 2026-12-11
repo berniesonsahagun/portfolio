@@ -1,9 +1,18 @@
 .stage {
   position: relative;
-  display: grid;
-  place-items: center;
+  isolation: isolate;
   width: 100vw;
   height: 100vh;
   height: 100dvh;
   overflow: hidden;
+  background: var(--color-bg);
+}
+
+/* Children are centred on the stage, above the backdrop and HUD. */
+.content {
+  position: relative;
+  z-index: var(--z-menu);
+  display: grid;
+  place-items: center;
+  height: 100%;
 }
