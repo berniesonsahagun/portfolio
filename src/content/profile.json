@@ -4,10 +4,10 @@
   "role": "Software Engineer",
   "email": "berniesonsahagun@gmail.com",
   "photo": {
-    "key": "about/bernie-me.jpg",
+    "key": "about/bernie-me.webp",
     "alt": "Bernie at his peak",
-    "width": 1329,
-    "height": 1280
+    "width": 800,
+    "height": 771
   },
   "resume": {
     "label": "View my resume",

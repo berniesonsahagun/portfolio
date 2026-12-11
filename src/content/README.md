@@ -18,7 +18,7 @@ schema on start-up, on save in dev, and before `npm run build`, so a typo fails
 loudly instead of breaking a window. Import the typed data from
 `@/content` (`src/content/index.ts`).
 
-Images and files are **storage keys**, such as `about/bernie-me.jpg`, never
+Images and files are **storage keys**, such as `about/bernie-me.webp`, never
 full URLs. Give images `width` and `height` (the file's pixel size) so the
 layout doesn't jump while they load.
 
@@ -29,11 +29,11 @@ Keys resolve with `assetUrl(key)` from `src/lib/assets.ts`; render images with
 text, size and `loading="lazy"`.
 
 - **`VITE_ASSET_BASE_URL` set** (e.g. `https://assets.example.com/portfolio`):
-  `about/bernie-me.jpg` loads from
-  `https://assets.example.com/portfolio/about/bernie-me.jpg`. Changing the
+  `about/bernie-me.webp` loads from
+  `https://assets.example.com/portfolio/about/bernie-me.webp`. Changing the
   variable and rebuilding moves every image to the new host.
 - **Unset** (local dev): keys load from `public/assets/`, so
-  `about/bernie-me.jpg` is `public/assets/about/bernie-me.jpg`.
+  `about/bernie-me.webp` is `public/assets/about/bernie-me.webp`.
 
 To set it locally, copy `.env.example` to `.env.local`. In production, set it
 in the hosting provider's environment settings.
