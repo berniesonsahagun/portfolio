@@ -1,3 +1,4 @@
+import { EdgeLinks } from "@/components/EdgeLinks/EdgeLinks";
 import { Stage } from "@/components/Stage/Stage";
 import { site } from "@/content";
 import styles from "./App.module.css";
@@ -14,6 +15,7 @@ function App() {
         </h1>
         <p className={styles.tagline}>{tagline}</p>
       </div>
+      <EdgeLinks />
     </Stage>
   );
 }
