@@ -6,8 +6,8 @@
  * inferred types and the typed data from src/content/index.ts.
  *
  * Image and file fields are storage keys relative to the asset base URL
- * (e.g. "projects/togather/cover.webp"), never full URLs. assetUrl() in #4
- * turns a key into a URL.
+ * (e.g. "projects/togather/cover.webp"), never full URLs. assetUrl() in
+ * src/lib/assets.ts turns a key into a URL.
  */
 import { z } from "zod";
 
@@ -16,9 +16,15 @@ const assetKey = z
   .string()
   .regex(/^(?!\/)(?![a-z]+:)[\w\-./]+$/i, "must be a relative asset key, not a URL or absolute path");
 
+/**
+ * An image from storage. width/height are the file's intrinsic pixel size:
+ * set them so the browser reserves space before the image loads.
+ */
 const image = z.object({
   key: assetKey,
   alt: z.string(),
+  width: z.number().int().positive().optional(),
+  height: z.number().int().positive().optional(),
 });
 
 const link = z.object({
@@ -193,6 +199,7 @@ export const contentSchemas = {
   "contact.json": contactSchema,
 } as const;
 
+export type Image = z.infer<typeof image>;
 export type ViewId = z.infer<typeof viewIdSchema>;
 export type Site = z.infer<typeof siteSchema>;
 export type Profile = z.infer<typeof profileSchema>;

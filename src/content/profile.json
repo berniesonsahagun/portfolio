@@ -5,7 +5,9 @@
   "email": "berniesonsahagun@gmail.com",
   "photo": {
     "key": "about/bernie-me.jpg",
-    "alt": "Bernie at his peak"
+    "alt": "Bernie at his peak",
+    "width": 1329,
+    "height": 1280
   },
   "resume": {
     "label": "View my resume",

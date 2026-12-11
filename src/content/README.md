@@ -19,7 +19,24 @@ loudly instead of breaking a window. Import the typed data from
 `@/content` (`src/content/index.ts`).
 
 Images and files are **storage keys**, such as `about/bernie-me.jpg`, never
-full URLs. They resolve against the asset base URL (issue #4).
+full URLs. Give images `width` and `height` (the file's pixel size) so the
+layout doesn't jump while they load.
+
+## Images and files
+
+Keys resolve with `assetUrl(key)` from `src/lib/assets.ts`; render images with
+`<AssetImage image={...} />` from `src/components/AssetImage`, which adds alt
+text, size and `loading="lazy"`.
+
+- **`VITE_ASSET_BASE_URL` set** (e.g. `https://assets.example.com/portfolio`):
+  `about/bernie-me.jpg` loads from
+  `https://assets.example.com/portfolio/about/bernie-me.jpg`. Changing the
+  variable and rebuilding moves every image to the new host.
+- **Unset** (local dev): keys load from `public/assets/`, so
+  `about/bernie-me.jpg` is `public/assets/about/bernie-me.jpg`.
+
+To set it locally, copy `.env.example` to `.env.local`. In production, set it
+in the hosting provider's environment settings.
 
 ## Still placeholder
 
@@ -31,5 +48,5 @@ full URLs. They resolve against the asset base URL (issue #4).
   `site.json` tagline and kicker, `about.json` headline/intro/cta,
   `contact.json` headline and body, project `summary` one-liners, and
   `category` labels.
-- `profile.json` photo and resume keys point at files that are still in
-  `src/assets/` until the bucket is set up (#4/#5).
+- `profile.json` photo and resume are served from `public/assets/` until the
+  bucket is set up (#5).
