@@ -1,0 +1,128 @@
+/*
+ * Night Signal theme tokens.
+ * Values are read off the Figma page "Main Menu · v2" (frames 6:2, 7:2, 7:173, 7:357),
+ * which has no Figma variables or styles of its own. Components should use only these.
+ */
+:root {
+  /* ---- Colour: surfaces (darkest to lightest) ---- */
+  --color-void: #05070b; /* behind everything; base of the scrim */
+  --color-bg: #0b0f16; /* page background, near-black navy */
+  --color-surface: #0f141d; /* backdrop panel, social chips */
+  --color-surface-raised: #101722; /* main menu title bar, menu rows */
+  --color-window: #111722; /* floating window body */
+  --color-window-bar: #1c2631; /* floating window title bar */
+  --color-control: #111923; /* close button */
+
+  /* ---- Colour: brand ---- */
+  --color-accent: #e8ff49; /* acid yellow-green */
+  --color-on-accent: #14180c; /* text on accent buttons */
+  --color-on-accent-alt: #0f141d; /* text on the active menu row */
+  --color-teal: #62e4dd;
+  --color-magenta: #ff709d;
+
+  /* ---- Colour: text ---- */
+  --color-text: #edf0eb;
+  --color-text-muted: #b1bcc9; /* body copy inside windows */
+  --color-text-dim: #a1acba; /* hints, handles, status lines */
+
+  /* ---- Colour: lines ---- */
+  --color-border: #405360; /* panels, menu rows, edge frame */
+  --color-border-strong: #6d8291; /* floating window outline */
+  --color-border-control: #5a6c79; /* close button */
+  --color-divider: #516473; /* under a window title bar */
+  --color-divider-subtle: #34434d; /* above a window footer */
+  --color-grid: rgb(86 114 127 / 0.75); /* map boundary */
+
+  /* ---- Colour: translucent fills ---- */
+  --color-surface-glass: rgb(15 20 29 / 0.9); /* social chips */
+  --color-row-glass: rgb(16 23 34 / 0.85); /* default menu row */
+  --color-window-glass: rgb(13 18 26 / 0.94); /* main menu window */
+  --color-overlay: rgb(5 7 11 / 0.6); /* dim scrim behind an open window */
+  --color-atmos-teal: rgb(40 96 117 / 0.32); /* radial light, left */
+  --color-atmos-magenta: rgb(96 36 64 / 0.25); /* radial light, right */
+
+  /* ---- Glow and shadow ---- */
+  --glow-accent: 0 0 40px rgb(232 255 73 / 0.25); /* open window halo */
+  --glow-accent-strong: 0 0 14px rgb(232 255 73 / 0.45); /* active menu row */
+  --glow-accent-bar: 0 0 10px rgb(232 255 73 / 0.9); /* acid indicator bar */
+  --glow-teal: 0 0 40px rgb(98 228 221 / 0.28); /* main menu window */
+  --glow-teal-bar: 0 0 8px rgb(98 228 221 / 0.8);
+  --glow-magenta-bar: 0 0 8px rgb(255 112 157 / 0.8);
+  --glow-text-accent: 0 0 24px rgb(232 255 73 / 0.35); /* display title */
+  --shadow-window: 0 24px 48px rgb(0 0 0 / 0.6);
+  --blur-glass: 6px;
+
+  /* ---- Type: families ---- */
+  --font-display: "Space Grotesk Variable", "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --font-body: "Inter Variable", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* ---- Type: weights ---- */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+
+  /* ---- Type: sizes ---- */
+  --text-display: 76px; /* NIGHT SIGNAL on the main menu */
+  --text-title: 62px; /* window headline */
+  --text-menu: 34px; /* menu row label */
+  --text-brand: 19px; /* corner brand lockup */
+  --text-body-lg: 16px; /* window copy */
+  --text-body: 15px; /* main menu tagline */
+  --text-button: 14px;
+  --text-label-lg: 13px; /* menu row number */
+  --text-label: 12px; /* window titles, social labels */
+  --text-label-sm: 11px; /* hints, status, kicker */
+  --text-label-xs: 10px; /* footers */
+
+  /* ---- Type: line height and tracking ---- */
+  --leading-none: 1;
+  --leading-title: 60px;
+  --leading-body: 25px;
+  --leading-normal: normal;
+  --tracking-display: -0.02em; /* 76px: -1.52px */
+  --tracking-title: -0.048em; /* 62px: -3px */
+  --tracking-menu: 0.02em; /* 34px: 0.68px */
+  --tracking-label: 0.12em; /* social labels, hints */
+  --tracking-label-wide: 0.14em; /* status lines, kicker */
+
+  /* ---- Spacing (px names match the Figma values) ---- */
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-60: 60px;
+
+  /* ---- Radius (Night Signal is hard-edged) ---- */
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-full: 9999px; /* status dots */
+
+  /* ---- Borders ---- */
+  --border-width: 1px;
+  --indicator-height: 2px;
+
+  /* ---- Layout ---- */
+  --frame-inset: 32px; /* edge frame distance from viewport */
+  --window-width: 542px;
+  --menu-width: 600px;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+
+  /* ---- Layers ---- */
+  --z-backdrop: 0;
+  --z-chrome: 10;
+  --z-menu: 20;
+  --z-overlay: 30;
+  --z-window: 40;
+}

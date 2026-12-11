@@ -1,0 +1,4 @@
+/* Self-hosted fonts via Fontsource (bundled by Vite, no third-party requests). */
+@import "@fontsource-variable/space-grotesk/wght.css"; /* display */
+@import "@fontsource-variable/inter/wght.css"; /* body */
+@import "@fontsource/ibm-plex-mono/500.css"; /* labels */

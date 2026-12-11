@@ -1,7 +1,33 @@
+.lockup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.kicker {
+  color: var(--color-magenta);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label-wide);
+}
+
 .title {
-  margin: 0;
-  font-size: clamp(2rem, 6vw, 4.5rem);
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-none);
+  letter-spacing: var(--tracking-display);
+  text-shadow: var(--glow-text-accent);
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+.tagline {
+  color: var(--color-text-dim);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
 }
