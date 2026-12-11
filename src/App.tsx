@@ -1,12 +1,11 @@
-import Desktop from "@/components/Desktop";
-import "@react95/core/GlobalStyle";
-import "@react95/core/themes/storm.css";
+import { Stage } from "@/components/Stage/Stage";
+import styles from "./App.module.css";
 
 function App() {
   return (
-    <>
-      <Desktop />
-    </>
+    <Stage>
+      <h1 className={styles.title}>Night Signal</h1>
+    </Stage>
   );
 }
 

@@ -11,13 +11,4 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  build: {
-    rollupOptions: {
-      treeshake: {
-        // @react95/icons >=2.5 sets `Icon.displayName` at module top level and
-        // ships no `sideEffects: false`, so without this every icon is bundled.
-        moduleSideEffects: (id) => !id.includes("/@react95/icons/"),
-      },
-    },
-  },
 });
