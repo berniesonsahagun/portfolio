@@ -1,0 +1,140 @@
+{
+  "window": { "footer": "PROFILE // 01" },
+  "kicker": "SOFTWARE ENGINEER",
+  "headline": { "lead": "Hi there,", "accent": "I'm Bernie." },
+  "intro": "I'm a software engineer who has worked across frontend, backend, DevOps, documentation, automation, SEO, and management.",
+  "bio": [
+    "I'm Bernie, a software engineer. Throughout my career, I've worked in various roles in software development—spanning frontend, backend, DevOps, documentation, automation, SEO, and management. I've also been involved in a wide range of projects, such as landing pages, e-commerce sites, and internal dashboards. You could say that I'm versatile, but what I love most is still my original passion—software development, coding, and tinkering with things."
+  ],
+  "cta": {
+    "label": "View projects",
+    "view": "projects",
+    "note": "02 / SELECTED WORK"
+  },
+  "summary": "A Software Engineer with expertise in developing scalable, responsive web solutions using modern frameworks like NextJS, React, and Webflow. Proven track record of managing end-to-end development, maintaining high-quality standards across multiple platforms. Passionate about leveraging technology to create seamless user experiences and committed to continuous learning.",
+  "experience": [
+    {
+      "title": "Software Engineer",
+      "company": "Contact Agency Ltd",
+      "location": "London, England",
+      "start": "2024-02",
+      "end": null,
+      "summary": "At Contact Agency, I develop and deploy brand websites using Webflow, NextJS, and/or Contentful, ensuring that the websites are pixel-perfect to the designs and responsive on different screens. I focus on creating reusable components with NextJS and TailwindCSS, making sure that what I did yesterday, was something that can still be useful today."
+    },
+    {
+      "title": "Assistant Head of Web and MarTech",
+      "company": "IMPACT! Brands and Communications",
+      "location": "Singapore",
+      "start": "2022-04",
+      "end": null,
+      "summary": "As the Assistant Head of Web and MarTech, I oversee core development strategies, quality control, and project timelines. In my first year, I successfully delivered and deployed five projects, all of which were retained for ongoing maintenance. I manage shared hosting accounts, ensuring compliance with client security policies, resolving bugs, and optimizing website performance. I also lead the adoption of new technologies, including ReactJS, Supabase, GSAP, and Webflow, to enhance development processes and improve the quality of deliverables."
+    },
+    {
+      "title": "React Developer",
+      "company": "Hoorooh Digital",
+      "location": "Colorado, USA",
+      "start": "2022-10",
+      "end": "2023-01",
+      "employment": "Project-based",
+      "summary": "I migrated a legacy portfolio website to the latest ReactJS framework, enhancing performance and maintainability. I collaborated with the development team to create a multi-website repository utilizing React, Gatsby, and GraphQL."
+    },
+    {
+      "title": "Web Developer",
+      "company": "IMPACT! Brands and Communications",
+      "location": "Singapore",
+      "start": "2021-07",
+      "end": "2022-04",
+      "summary": "Starting as a Web Developer, I built responsive websites from design files using Figma, Photoshop, and Adobe XD. I used platforms like Webflow, WordPress, Wix, and Unbounce, to develop websites that are true to their designs down to the last pixel."
+    },
+    {
+      "title": "Sole Web Developer",
+      "company": "Razza Consulting Group, Inc.",
+      "location": "Quezon City, PH",
+      "start": "2020-07",
+      "end": "2021-07",
+      "summary": "As the sole Web Developer at Razza Consulting Group, I managed all technical deliverables, including website development using WordPress, AWS hosting, and domain management. I implemented security policies, maintained backups, and ensured the reliability and data integrity of client websites."
+    },
+    {
+      "title": "Android Developer Intern",
+      "company": "Samsung R&D Institute Philippines",
+      "location": "Taguig, NCR, PH",
+      "start": "2017-06",
+      "end": "2017-08",
+      "employment": "Internship",
+      "summary": "As an Android Developer Intern, I collaborated within an agile development team to design and deliver a functional news application prototype within one month, which we successfully presented to management. The internship provided hands-on experience in Android development, system requirements specification, and agile methodologies. I focused on implementing features and adapting to new programming languages and frameworks, allowing me to quickly learn and apply unfamiliar technologies. Despite tight timelines, our team effectively delivered a working application, showcasing our ability to work cohesively and meet project goals."
+    }
+  ],
+  "education": [
+    {
+      "degree": "BS Computer Science",
+      "honors": "Honor Roll",
+      "school": "University of the Philippines - Los Baños",
+      "summary": "My Bachelor's Thesis in computer science handled the issues faced by a non-profit organization in handling their translation for the internal dashboard they created. The process flow on handling the translation since they were using i18n package from Angular. Not all the content in the dashboard was tagged with the i18n tags, so first I had to parse the codebase and directly output the existing translations into the platform that I developed. Then I invited the translators to the platform to edit the translations. Lastly, the translations inside the platform was integrated back to the Angular codebase."
+    }
+  ],
+  "skills": {
+    "intro": [
+      "I am versatile. I can be your jack-of-all-trades but I don't want to be a master of none. I'll show you here what I think is my level right now, and I'll tell myself to update this in the future. This ain't bragging, but this is my humble journey.",
+      "Let me show you what I have, of course, in numbers."
+    ],
+    "groups": [
+      {
+        "name": "Frontend Development",
+        "items": [
+          { "name": "React", "level": 95 },
+          { "name": "NextJS", "level": 75 },
+          { "name": "HTML", "level": 99 },
+          { "name": "CSS", "level": 99 },
+          { "name": "TypeScript", "level": 80 },
+          { "name": "Angular", "level": 60 }
+        ]
+      },
+      {
+        "name": "Backend Development",
+        "items": [
+          { "name": "NodeJS", "level": 80 },
+          { "name": ".NET Framework", "level": 35 },
+          { "name": "Python (Flask and FastAPI)", "level": 25 },
+          { "name": "Databases", "level": 75 }
+        ]
+      },
+      {
+        "name": "DevOpsSec",
+        "items": [
+          { "name": "Git / GitHub / GitLab", "level": 55 },
+          { "name": "AWS Server", "level": 35 },
+          { "name": "Docker", "level": 15 },
+          { "name": "Kubernetes", "level": 5 },
+          { "name": "Automation", "level": 40 },
+          { "name": "Testing", "level": 15 },
+          { "name": "Security", "level": 25 }
+        ]
+      },
+      {
+        "name": "SEO & Marketing",
+        "items": [
+          { "name": "Google Analytics", "level": 35 },
+          { "name": "Google Tag Manager", "level": 35 },
+          { "name": "Google Ads", "level": 20 },
+          { "name": "Google Looker Studio", "level": 55 },
+          { "name": "Google Search Console", "level": 30 },
+          { "name": "SEO", "level": 25 }
+        ]
+      }
+    ],
+    "soft": [
+      "Project Management",
+      "Timeboxing",
+      "Agile Methodology",
+      "Reporting",
+      "Communication"
+    ]
+  },
+  "interests": [
+    "Cycling and Running",
+    "Webtoons",
+    "DevOps and SRE",
+    "Automation",
+    "Exploring New Tech Stack"
+  ]
+}

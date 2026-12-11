@@ -1,0 +1,113 @@
+{
+  "window": { "footer": "WORK INDEX" },
+  "headline": "Selected work",
+  "intro": "This is a shortened, non-visual version of my portfolio without detailed information on the projects I have been working on. If you are interested in hitting me up for a job, just contact me!",
+  "items": [
+    {
+      "id": "togather",
+      "title": "Togather",
+      "category": "SaaS application",
+      "year": null,
+      "role": "Software Engineer",
+      "summary": "Reusable, pixel-accurate components for a leading UK event booking platform.",
+      "details": [
+        {
+          "text": "Togather is a leading event booking platform in the UK. My role in this project was to create reusable components exactly as the design provided. Moreover, I integrated these components with their backend, ensuring performance and functionality is up to the coding standards."
+        }
+      ],
+      "tags": ["React", "Components", "Backend integration"],
+      "image": null,
+      "links": [{ "label": "togather.com", "url": "https://togather.com/" }]
+    },
+    {
+      "id": "killington",
+      "title": "Killington Ski Resort",
+      "category": "SaaS application",
+      "year": null,
+      "role": "Software Engineer",
+      "summary": "Moved 10+ websites in one Angular mono-repo to Gatsby and GraphQL.",
+      "details": [
+        {
+          "text": "Killington Ski Resort is a Mono-repo Multi-website Deployment using Gatsby and GraphQL. My role was to convert an existing Angular codebase repository into the new Gatsby and GraphQL setup. There were 10+ websites within the same repository. I also maintained and managed the components afterwards, ensuring that the transition was seamless."
+        }
+      ],
+      "tags": ["Gatsby", "GraphQL", "Angular", "Mono-repo"],
+      "image": null,
+      "links": [{ "label": "killington.com", "url": "https://www.killington.com/" }]
+    },
+    {
+      "id": "merk",
+      "title": "Merk",
+      "category": "SaaS application",
+      "year": null,
+      "role": "Hobbyist",
+      "summary": "A platform connecting homeowners in the Philippines with trusted blue-collar workers.",
+      "details": [
+        {
+          "heading": "Background",
+          "text": "I'm from the Philippines, where finding skilled blue-collar workers for home repairs and construction—like plumbing and electrical work—can be challenging. Having faced this struggle myself, I also learned that many workers experience unstable income due to irregular job opportunities. This inspired me to create a SaaS platform that connects homeowners with trusted blue-collar workers, making it easier to find reliable help while providing workers with steady job opportunities."
+        },
+        {
+          "heading": "Solution",
+          "text": "I'm building an app using Next.js for a robust and high-performance frontend, paired with .NET Framework for a code-first backend approach. This project not only delivers a scalable platform but also helps me enhance my skills in both frontend and backend development."
+        }
+      ],
+      "tags": ["Next.js", ".NET"],
+      "image": null,
+      "links": []
+    },
+    {
+      "id": "visual-integrity-checker",
+      "title": "Visual Integrity Checker",
+      "category": "Internal tool",
+      "year": null,
+      "role": "Software Engineer",
+      "summary": "Scheduled screenshots compared to a baseline to catch broken styles across many sites.",
+      "details": [
+        {
+          "heading": "Background",
+          "text": "Managing multiple websites across platforms like WordPress, Webflow, Wix, and static sites can be a nightmare, especially when caches fail to update properly, causing broken styles. This experience inspired me to develop a tool that simplifies monitoring and maintenance, ensuring websites remain stable and visually intact."
+        },
+        {
+          "heading": "Solution",
+          "text": "Using Playwright and some CRON Job, I built a script that would take screenshots of the websites periodically. These screenshots would be compared to a baseline screenshot. If a significant change was detected, a report would be sent to me indicating a problem."
+        }
+      ],
+      "tags": ["Playwright", "Cron", "Automation"],
+      "image": null,
+      "links": []
+    },
+    {
+      "id": "hush-management",
+      "title": "Hush Management",
+      "category": "Talent website",
+      "year": null,
+      "role": "Sole Developer",
+      "summary": "A detailed revamp of a talent agency site with a Contentful CMS the client runs themselves.",
+      "details": [
+        {
+          "text": "Built with NextJS, TailwindCSS, and Contentful, this website is a modern revamp of the client's previous website. The design was implemented in great detail, and a CMS was setup using Contentful for the client to update their content hassle-free. It features interactive elements and a slick user-experience that NextJS provides."
+        }
+      ],
+      "tags": ["Next.js", "TailwindCSS", "Contentful"],
+      "image": null,
+      "links": [{ "label": "hushmanagement.co.uk", "url": "https://hushmanagement.co.uk/" }]
+    },
+    {
+      "id": "root-management",
+      "title": "ROOT Management",
+      "category": "Talent website",
+      "year": null,
+      "role": "Sole Developer",
+      "summary": "A sister revamp to Hush Management, also on Next.js and Contentful.",
+      "details": [
+        {
+          "text": "Built with NextJS, TailwindCSS, and Contentful, this website is a modern revamp of the client's previous website—similar to Hush Management. The design was implemented in great detail, and a CMS was setup using Contentful for the client to update their content hassle-free. It features interactive elements and a slick user-experience that NextJS provides."
+        }
+      ],
+      "tags": ["Next.js", "TailwindCSS", "Contentful"],
+      "image": null,
+      "links": [{ "label": "root-mgmt.com", "url": "https://root-mgmt.com/" }]
+    }
+  ]
+}

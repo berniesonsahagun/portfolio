@@ -1,0 +1,14 @@
+{
+  "name": "Bernieson Sahagun",
+  "shortName": "Bernie",
+  "role": "Software Engineer",
+  "email": "berniesonsahagun@gmail.com",
+  "photo": {
+    "key": "about/bernie-me.jpg",
+    "alt": "Bernie at his peak"
+  },
+  "resume": {
+    "label": "View my resume",
+    "file": "resume/SAHAGUN_Bernieson-Resume.pdf"
+  }
+}

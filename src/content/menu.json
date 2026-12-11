@@ -1,0 +1,5 @@
+[
+  { "id": "about", "label": "ABOUT", "file": "WHO.TXT" },
+  { "id": "projects", "label": "PROJECTS", "file": "WORK.DIR" },
+  { "id": "contact", "label": "CONTACT", "file": "PING.EXE" }
+]

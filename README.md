@@ -20,6 +20,11 @@ npm run build     # typecheck and build to dist/
 npm run lint
 ```
 
+## Content
+
+All copy and links live in JSON under [`src/content/`](src/content/README.md),
+checked against zod schemas when Vite runs.
+
 ## Contact
 
 - Email: berniesonsahagun@gmail.com
