@@ -1,0 +1,17 @@
+{
+  "brand": {
+    "title": { "lead": "NIGHT", "accent": "SIGNAL" },
+    "subtitle": "PORTFOLIO OS"
+  },
+  "statusTop": "NC // LIVE",
+  "statusBottom": "SYSTEM ONLINE",
+  "version": "PORTFOLIO OS / V.02",
+  "menuWindow": {
+    "title": "MAIN_MENU.EXE",
+    "kicker": "[+] SOFTWARE ENGINEER // NC-2077",
+    "headline": { "lead": "NIGHT", "accent": "SIGNAL" },
+    "tagline": "Built at the edge. Pick a channel.",
+    "hint": "SELECT ↑ ↓ // ENTER TO OPEN"
+  },
+  "closeLabel": "Close window"
+}

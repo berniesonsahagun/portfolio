@@ -1,0 +1,50 @@
+[
+  {
+    "id": "linkedin",
+    "label": "LINKEDIN",
+    "handle": "in/bernieson-sahagun",
+    "url": "https://www.linkedin.com/in/bernieson-sahagun/",
+    "edge": "top",
+    "accent": "accent"
+  },
+  {
+    "id": "github",
+    "label": "GITHUB",
+    "handle": "@berniesonsahagun",
+    "url": "https://github.com/berniesonsahagun/",
+    "edge": "bottom",
+    "accent": "accent"
+  },
+  {
+    "id": "behance",
+    "label": "BEHANCE",
+    "handle": "/bernie",
+    "url": null,
+    "edge": "left",
+    "accent": "magenta"
+  },
+  {
+    "id": "dribbble",
+    "label": "DRIBBBLE",
+    "handle": "@bernie",
+    "url": null,
+    "edge": "left",
+    "accent": "magenta"
+  },
+  {
+    "id": "instagram",
+    "label": "INSTAGRAM",
+    "handle": "@bernie",
+    "url": null,
+    "edge": "right",
+    "accent": "teal"
+  },
+  {
+    "id": "email",
+    "label": "EMAIL",
+    "handle": "berniesonsahagun@gmail.com",
+    "url": "mailto:berniesonsahagun@gmail.com",
+    "edge": "right",
+    "accent": "teal"
+  }
+]
