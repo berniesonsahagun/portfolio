@@ -1,0 +1,163 @@
+/* Contact window (Figma "Contact open" frame). Values come from src/styles/tokens.css. */
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.kicker {
+  color: var(--color-magenta);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label-wide);
+}
+
+.headline {
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-title);
+  letter-spacing: var(--tracking-title);
+}
+
+.accent {
+  color: var(--color-accent);
+  text-shadow: var(--glow-text-accent);
+}
+
+.body {
+  color: var(--color-text-muted);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-body);
+}
+
+/* ---- Email ---- */
+
+.emailBox {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  margin-top: var(--space-4);
+  padding: var(--space-8) var(--space-8) var(--space-8) var(--space-20);
+  border: var(--border-width) solid var(--color-border-strong);
+  background: var(--color-bg);
+}
+
+.email {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: var(--text-body-lg);
+  font-weight: var(--weight-medium);
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.email:hover {
+  color: var(--color-accent);
+}
+
+.copy {
+  flex: none;
+  padding: var(--space-10) var(--space-16);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-family: var(--font-display);
+  font-size: var(--text-button);
+  font-weight: var(--weight-bold);
+  cursor: pointer;
+  transition: box-shadow var(--duration-fast) var(--ease-out);
+}
+
+.copy:hover,
+.copy[data-copied] {
+  box-shadow: var(--glow-accent-strong);
+}
+
+.email:focus-visible,
+.copy:focus-visible {
+  outline: var(--border-width) solid var(--color-accent);
+  outline-offset: var(--space-4);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---- Channels ---- */
+
+.channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-10);
+}
+
+.channel {
+  --dot: var(--color-accent);
+  --dot-glow: var(--glow-accent-bar);
+
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-10);
+  padding: var(--space-10) var(--space-14);
+  border: var(--border-width) solid var(--color-border);
+  background: var(--color-surface-glass);
+  color: var(--color-text);
+  text-decoration: none;
+  transition: border-color var(--duration-fast) var(--ease-out);
+}
+
+.channel[data-accent="magenta"] {
+  --dot: var(--color-magenta);
+  --dot-glow: var(--glow-magenta-bar);
+}
+
+.channel[data-accent="teal"] {
+  --dot: var(--color-teal);
+  --dot-glow: var(--glow-teal-bar);
+}
+
+.channel:hover {
+  border-color: var(--dot);
+}
+
+.channel:focus-visible {
+  outline: var(--border-width) solid var(--dot);
+  outline-offset: var(--space-2);
+}
+
+.channel svg {
+  color: var(--color-accent);
+}
+
+.dot {
+  width: var(--space-4);
+  height: var(--space-4);
+  border-radius: var(--radius-full);
+  background: var(--dot);
+  box-shadow: var(--dot-glow);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-label);
+}
+
+.handle {
+  color: var(--color-text-dim);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+}

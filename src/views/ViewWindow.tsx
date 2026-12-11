@@ -8,8 +8,8 @@ import {
 import { about, contact, menu, projects, site, type ViewId } from "@/content";
 
 import { AboutView } from "./About/AboutView";
+import { ContactView } from "./Contact/ContactView";
 import { ProjectsView } from "./Projects/ProjectsView";
-import styles from "./ViewWindow.module.css";
 
 export interface ViewProps {
   /** Opens another window in place of this one (e.g. About's "View projects"). */
@@ -24,10 +24,6 @@ interface ViewConfig {
 }
 
 const pad = (n: number) => String(n).padStart(2, "0");
-
-function Placeholder({ label }: { label: string }) {
-  return <p className={styles.placeholder}>{label} is on its way.</p>;
-}
 
 /** Window settings and content for each menu item. */
 const VIEWS: Record<ViewId, ViewConfig> = {
@@ -47,7 +43,7 @@ const VIEWS: Record<ViewId, ViewConfig> = {
     tone: "magenta",
     size: "default",
     footer: contact.window.footer,
-    render: () => <Placeholder label="Contact" />,
+    render: () => <ContactView />,
   },
 };
 
